@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+
 public class SettingsManager : MonoBehaviour
 {
     public TMP_Dropdown jumpkeyInput;
@@ -20,7 +21,7 @@ public class SettingsManager : MonoBehaviour
     public void SaveSettings()
     {
         PlayerPrefs.SetInt("JumpKey", jumpkeyInput.value);
-        PlayerPrefs.SetFloat("Volume",volumeSlider.value);
+        PlayerPrefs.SetFloat("Volume", volumeSlider.value);
 
         PlayerPrefs.SetInt("Graphics", graphics.value);
         PlayerPrefs.SetFloat("Sens", sensSlider.value);
@@ -31,7 +32,7 @@ public class SettingsManager : MonoBehaviour
     {
         PlayerPrefs.DeleteAll();
 
-        jumpkeyInput.value=0;
+        jumpkeyInput.value = 0;
         volumeSlider.value = 0.5f;
         sensSlider.value = 1f;
         graphics.value = 1;

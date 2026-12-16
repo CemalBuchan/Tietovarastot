@@ -2,9 +2,6 @@ using System.IO;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-/// <summary>
-/// Player vastaa pelaajan toiminnasta (liikkuminen, hyökkäys).
-/// </summary>
 public class Player : MonoBehaviour
 {
     private Health health;
@@ -12,10 +9,8 @@ public class Player : MonoBehaviour
 
     void Awake()
     {
-        // TODO: hae Health-komponentti
         health = GetComponent<Health>();
         score = GetComponent<Score>();
-
     }
 
     private void Start()
@@ -49,7 +44,6 @@ public class Player : MonoBehaviour
 
     public void TakeDamage(int amount)
     {
-        // TODO: vähennä elämää Healthin kautta
         health.Modify(-amount);
     }
 
@@ -88,8 +82,7 @@ public class Player : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("Tallennustiedostoa ei löytynyt!");
+            Debug.LogWarning("Tallennustiedostoa ei lÃ¶ytynyt!");
         }
     }
 }
-
